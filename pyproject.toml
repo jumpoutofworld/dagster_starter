@@ -5,6 +5,7 @@ version = "0.1.0"
 dependencies = [
     "dagster",
     "dagster-cloud>=1.13.4",
+    "pandas>=2.3.3",
 ]
 
 [dependency-groups]
